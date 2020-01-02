@@ -1,5 +1,3 @@
-## 💻 Comandos do Git
-
 Com nosso repositório já em nossa máquina, irei criar um documento de texto para exemplificar um projeto ou código...
 
 ![](https://cdn.discordapp.com/attachments/576875163686010911/661652644321820707/unknown.png)
