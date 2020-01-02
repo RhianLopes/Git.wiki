@@ -1,4 +1,3 @@
-## 🙂🙃🙂 E se eu estiver em Dupla ou mais pessoas?
 
 É muito comum trabalharmos em um projeto em mais pessoas, "Então eu vou ter que rodar ```git clone``` toda vez que meu colega adicionar um commit novo dele?". Nada disso, para isso temos o comando...
 
