@@ -1,5 +1,3 @@
-## 🤔 Mas o que é Git?
-
 Git é um controlador de versionamento [open-source](https://canaltech.com.br/produtos/O-que-e-open-source/), ou seja, você consegue controlar a versão do seu código, projeto ou trabalho "Tá... Rhian. Mas pra quê vou usar isso?"
 
 Digamos que você está em sua casa, fazendo seu integrador, quando sua amigo chega para te convidar pra caçar pokemon, sem conseguir recusar, você vai e sai com ele. Ao voltar, sua mãe logo fala que foi em seu computador ver uma receita e apareceu uma tela azul, você se lembra "Minha nossa! Meu trabalho! Eu tinha salvado?", caso você não tenha salvado, terá que esperar seu computador ir para o concerto, que demora em torno de 2 semanas, e só depois disso poderá continuar seu projeto, sendo que falta apenas 1 dia para entregar.
